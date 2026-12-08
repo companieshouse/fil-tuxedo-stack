@@ -5,8 +5,16 @@ terraform {
 
   required_providers {
     aws = {
-      version = ">= 5.0, < 6.29"
       source  = "hashicorp/aws"
+      version = "6.75.0"
+    }
+    cloudinit = {
+      source  = "hashicorp/cloudinit"
+      version = "2.4.1"
+    }
+    vault = {
+      source  = "hashicorp/vault"
+      version = "5.14.0"
     }
   }
 }
